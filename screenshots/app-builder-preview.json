@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meow Terminal",
+      "hasCanvas": false,
+      "bodyTextLen": 1893,
+      "bodyTextHash": "17726e91792b5dc9b6d63276329f528b2069834dc5c844bdd6d0231d9906e3dc",
+      "bodyTextPrefix": "Saltar al contenido Meow Terminal manual de linux meow@manual:~/",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meow Terminal",
+      "hasCanvas": false,
+      "bodyTextLen": 1498,
+      "bodyTextHash": "1c0928c6df2b03b5af9785641f74ca174ce80e6258c2bf469a0c44bc0a0bb88b",
+      "bodyTextPrefix": "Saltar al contenido Meow Terminal Doc TTY MEOW(7) MEOW(7) Meow T",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
